@@ -21,3 +21,7 @@ A portable and already compiled version of GCC and MinGW-w64 can be downloaded h
 Unpack the archive somewhere. There's a folder with g++.exe. That's the c++ compiler. To use it if you have the folder open in windows explorer, press alt+d to highlight the address bar, type `powershell` and press enter. A powershell window will open where you can enter the command.
 
 Even better is to add the folder containing g++ to the PATH environment variable so you can call g++ from everywhere. How to change environment variables: https://superuser.com/questions/949560/how-do-i-set-system-environment-variables-in-windows-10
+
+### make the program faster
+
+Tip: add the parameter `-march=native` for some extra speed if you don't need the program to work on older CPUs than the one you're currently using. With this parameter, GCC will freely use every instruction that your CPU has.
