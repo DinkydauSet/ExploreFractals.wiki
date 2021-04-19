@@ -10,9 +10,9 @@ Reasons for the parameters:
 | -static | includes every function in the executable so that it doesn't need DLLs |
 | -m64 | make it a 64-bit executable |
 | -O2 | optimize for speed (O2 gives a better result than O3 with my program) |
-| -ffast-math | make calculations faster at the cost of compliance with some floating point standards. Those | standards don't matter for fractals because the exact bits are not important. |
+| -ffast-math | make calculations faster at the cost of compliance with some floating point standards. Those standards don't matter for fractals because the exact bits are not important. |
 | -lgdi and -lcomdlg32 | libraries that should be linked to for the windows api functions used |
-| -D NDEBUG | compile as if `#define NDEBUG` is inserted as the first line. This disables debug mode. Debug mode enables many checks and more text output which reduces the speed of the program. |
+| -D NDEBUG | compile as if `#define NDEBUG` is inserted as the first line. This disables debug mode. Debug mode performs many checks and gives more text output which reduces the speed of the program. |
 
 ### how to execute the command
 
