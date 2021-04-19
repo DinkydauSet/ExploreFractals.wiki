@@ -18,8 +18,6 @@ Reasons for the parameters:
 
 A portable and already compiled version of GCC and MinGW-w64 can be downloaded here: http://winlibs.com/
 
-Unpack the archive somewhere. There's a folder with g++.exe. That's the c++ compiler. To compile the code, execute this command:
-
-To execute a command from a folder opened in windows explorer, press alt+d to highlight the address bar, type `powershell` and press enter. A powershell window will open where you can enter the command.
+Unpack the archive somewhere. There's a folder with g++.exe. That's the c++ compiler. To use it if you have the folder open in windows explorer, press alt+d to highlight the address bar, type `powershell` and press enter. A powershell window will open where you can enter the command.
 
 Even better is to add the folder containing g++ to the PATH environment variable so you can call g++ from everywhere. How to change environment variables: https://superuser.com/questions/949560/how-do-i-set-system-environment-variables-in-windows-10
