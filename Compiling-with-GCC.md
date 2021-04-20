@@ -24,4 +24,4 @@ Even better is to add the folder containing g++ to the PATH environment variable
 
 ### make the program faster
 
-Tip: add the parameter `-march=native` for some extra speed if you don't need the program to work on older CPUs than the one you're currently using. With this parameter, GCC will freely use every instruction that your CPU has without any regard for compatibility. This is great for personal use.
+Tip: add the parameter `-march=native` for some extra speed if you don't need the program to work on older CPUs than the one you're currently using. With this parameter, GCC will freely use every instruction that your CPU has without any regard for compatibility with other CPUs. This is great for personal use.
