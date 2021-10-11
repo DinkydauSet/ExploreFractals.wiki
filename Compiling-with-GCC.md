@@ -1,3 +1,5 @@
+# Version 8
+
 The program can be compiled with GCC 10.3.0 and MinGW-w64 with the following command.
 
 > g++ ExploreFractals.cpp -std=c++17 -s -static -m64 -O2 -ffast-math -lgdi32 -lcomdlg32 -D NDEBUG -o ExploreFractals.exe
@@ -25,3 +27,17 @@ Even better is to add the folder containing g++ to the PATH environment variable
 ### make the program faster
 
 Tip: add the parameter `-march=native` for some extra speed if you don't need the program to work on older CPUs than the one you're currently using. With this parameter, GCC will freely use every instruction that your CPU has without any regard for compatibility with other CPUs. This is great for personal use.
+
+# Version 9.0 and higher
+
+Compiling has become more difficult because version 9.0 and higher use Nana, which is a library that first has to be compiled itself and then linked to. In addition to the code in this repository, you need libnana.a (the compiled Nana library) and the nana folder with Nana's include files, and place them in the same folder as the code of this program, like this:
+
+![image](https://user-images.githubusercontent.com/29734312/133895305-65d8abec-09e0-4008-8750-f0b0239e644b.png)
+
+Then the program can be compiled with GCC with this command:
+
+> g++ ExploreFractals.cpp -std=c++17 -s -static -m64 -O2 -ffast-math -I. -L. -lnana -lgdi32 -lcomdlg32 -D NDEBUG -o ExploreFractals.exe
+
+The Nana files are not part of the source code of this program. To compile my program, you would have to first compile nana to get the file libnana.a. Nana's include files can be directly used after downloading the Nana source code.  I used commit e52779a of Nana, which is this commit: https://github.com/cnjinhao/nana/tree/e52779aee4cd79e1b65cb59398ae28c2a87d72d0
+
+To compile Nana, I used CMake and GCC. Nana has configuration files for CMake. I won't write an entire guide on how to do that right now but I have made a few notes for myself here: https://github.com/DinkydauSet/ExploreFractals/issues/22#issuecomment-827239532 . It's important to use c++17 for both Nana and my program.
