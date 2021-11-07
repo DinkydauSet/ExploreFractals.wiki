@@ -36,7 +36,7 @@ Compiling has become more difficult because version 9.0 and higher use Nana, whi
 
 Then the program can be compiled with GCC with this command:
 
-> g++ ExploreFractals.cpp -std=c++17 -s -static -m64 -O2 -ffast-math -I. -L. -lnana -lgdi32 -lcomdlg32 -D NDEBUG -o ExploreFractals.exe
+> g++ ExploreFractals.cpp -std=c++17 -s -static -m64 -O2 -ffast-math -fno-finite-math-only -I. -L. -lnana -lgdi32 -lcomdlg32 -D NDEBUG -o ExploreFractals.exe
 
 The Nana files are not part of the source code of this program. To compile my program, you would have to first compile nana to get the file libnana.a. Nana's include files can be directly used after downloading the Nana source code.  I used commit e52779a of Nana, which is this commit: https://github.com/cnjinhao/nana/tree/e52779aee4cd79e1b65cb59398ae28c2a87d72d0
 
