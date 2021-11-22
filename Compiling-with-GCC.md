@@ -30,7 +30,7 @@ Tip: add the parameter `-march=native` for some extra speed if you don't need th
 
 # Version 9.0 and higher
 
-Since version 9.0, compiling has become more difficult because the program uses nana, which is a GUI library that needs to be compiled separately and linked to.
+Since version 9.0, compiling has become more difficult because the program uses nana, which is a GUI library that needs to be compiled separately and linked to. Here is a video showing the whole process: https://www.youtube.com/watch?v=viamXKOPxxY
 
 There are 2 steps to compile ExploreFractals:
 1. compiling nana
