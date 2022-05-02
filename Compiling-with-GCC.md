@@ -55,7 +55,7 @@ There are more ways to compile nana but this is how I do it.
 
 Cmake is a program to generate compilation scripts for various compilers. Because nana provides a cmake file (called CMakeLists.txt), cmake can be used to generate a makefile for g++.
 
-The nana source code contains a file called CMakeLists.txt. This is the file that specifies what cmake should do. In cmake the location of the source code is the folder that contains this file. For example:
+The file called CMakeLists.txt is the file that specifies what cmake should do. In cmake the location of the source code is the folder that contains this file. For example:
 
 ![image](https://user-images.githubusercontent.com/29734312/142792787-706a9cbf-e1b4-45de-9ff5-8eb62d053add.png)
 
