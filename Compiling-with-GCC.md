@@ -44,8 +44,10 @@ First, how to compile nana:
 
 ### Compiling nana
 
-For my program I used commit e52779a of Nana, which is this commit: https://github.com/cnjinhao/nana/tree/e52779aee4cd79e1b65cb59398ae28c2a87d72d0
-To be safe you can download that exact commit. That is the nana source code.
+Version 9 uses commit e52779a of Nana, which is this commit: https://github.com/cnjinhao/nana/tree/e52779aee4cd79e1b65cb59398ae28c2a87d72d0
+To be safe you can download an exact commit. That is the nana source code.
+
+Versions 10 and 11 use commit 23af07c: https://github.com/cnjinhao/nana/tree/23af07c5579724448aa3c1de6aca1a768c813fca
 
 Compiling nana again comprises of 2 steps:
 1. generating a compilation script with cmake ( https://cmake.org/download/ )
